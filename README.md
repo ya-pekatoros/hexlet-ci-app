@@ -8,6 +8,7 @@ Starting boilerplate of [Strapi](https://strapi.io/) application
 
 Ценность в обвязке вокруг: на этом репозитории настраивают пайплайн, учатся читать красный CI и чинить сборку.
 
+
 ## System requirements
 
 - NodeJS >= 26

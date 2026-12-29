@@ -10,7 +10,7 @@ workflows:
     '.github/workflows/dependabot-automerge.yml': []
     '.github/workflows/main.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.7.1'
+        - 'jdx/mise-action@v5.8.0'
     '.github/workflows/pr-title.yml':
         - 'amannn/action-semantic-pull-request@v6.1.2'
 dependencies:
@@ -29,8 +29,8 @@ dependencies:
         commit: 'sha1-236a21c3b91f5db6d4e174b348674a0f0caac06d'
         owner_id: 216188
         repo_id: 738284564
-    'jdx/mise-action@v5.7.1':
-        ref: 'v5.7.1'
-        commit: 'sha1-a5ec3d509d64a7ab52a24d42140b1d69468bb72d'
+    'jdx/mise-action@v5.8.0':
+        ref: 'v5.8.0'
+        commit: 'sha1-52c224d3fd1306f28093070a2459b5ad26d3fcf7'
         owner_id: 216188
         repo_id: 738284564

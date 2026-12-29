@@ -19,7 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: jdx/mise-action@v5.8.0
-      - run: exit 1
       - run: mise run setup
       - run: mise run test
   verify:

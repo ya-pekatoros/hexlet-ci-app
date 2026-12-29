@@ -21,3 +21,9 @@ jobs:
       - uses: jdx/mise-action@v5.8.0
       - run: mise run setup
       - run: mise run test
+  verify:
+    name: CI result
+    needs: [lint, test]
+    runs-on: ubuntu-26.04
+    steps:
+      - run: echo "All checks passed"

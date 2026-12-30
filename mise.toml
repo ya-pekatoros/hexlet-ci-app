@@ -16,6 +16,7 @@ pkl = "latest"
 pnpm = "12"
 rumdl = "latest"
 typos = "latest"
+go = "1.27"
 
 [tasks.setup]
 description = "Поставить зависимости"
@@ -45,3 +46,6 @@ run = "hk check --all"
 [tasks.fix]
 description = "Применить автоисправления"
 run = "hk fix --all"
+
+[tasks.serve-demo]
+run = "go run demo-server.go"

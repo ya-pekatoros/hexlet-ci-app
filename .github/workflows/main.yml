@@ -30,11 +30,14 @@ jobs:
   parallel-demo:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: jdx/mise-action@v5.8.0
+      - uses: actions/checkout@v7
+      - uses: jdx/mise-action@v5
       - run: mise run setup
-      - parallel:
-        - name: Lint
-          run: mise run lint
-        - name: Test
-          run: mise run test
+      - name: Test
+        id: tests
+        background: true
+        run: mise run test
+      - name: Lint
+        run: mise run lint
+      - name: Wait for tests
+        wait: tests
